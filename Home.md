@@ -1,6 +1,6 @@
 # Welcome to the 160th SOR mod wiki!
 
-### WIP
+### ---WIP---
 
 Here you can find functions and their appropriate syntax for the desert loadout mod.
 
