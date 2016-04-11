@@ -2,7 +2,7 @@
 
 ### ---WIP---
 
-Here you can find functions and their appropriate syntax for the desert loadout mod.
+Here you can find functions and their appropriate syntax for the _desert loadout mod_.
 
 Available functions currently for mission makers are:
 
