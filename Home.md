@@ -1,6 +1,6 @@
-# Welcome to the 160th SOR Loadout Mod wiki!
+# Welcome to the 160th SOR mod wiki!
 
-Here you can find functions and their appropriate syntax.
+Here you can find functions and their appropriate syntax for the desert loadout mod.
 
 Available functions currently for mission makers are:
 
