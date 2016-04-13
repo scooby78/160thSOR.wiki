@@ -1,6 +1,8 @@
-# Welcome to the 160th SOR mod wiki!
+# Welcome to the 160th SOR loadout and mission making wiki!
 
 ### ---WIP---
+
+- [Mission Making rules](https://github.com/scooby78/160thSOR/wiki/Mission-Making-Rules)
 
 Here you can find functions and their appropriate syntax for the _**desert loadout mod**_.
 
