@@ -4,7 +4,7 @@
 
 Here mission makers can assess information and syntax available in the _**desert loadout mod**_ and required processes for making mission for official ops.
 
-    Note : The following rules are based on trial and error lessons previously learned and must be followed
+Note : The following rules are based on trial and error lessons previously learned and must be followed
 
 - [Mission Making rules](https://github.com/scooby78/160thSOR/wiki/Mission-Making-Rules)
 
