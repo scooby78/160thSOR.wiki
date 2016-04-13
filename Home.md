@@ -2,9 +2,11 @@
 
 ### ---WIP---
 
-- [Mission Making rules](https://github.com/scooby78/160thSOR/wiki/Mission-Making-Rules)
+Here mission makers can assess information and syntax available in the _**desert loadout mod**_ and required processes for making mission for official ops.
 
-Here you can find functions and their appropriate syntax for the _**desert loadout mod**_.
+    Note : The following rules are based on trial and error lessons previously learned and must be followed
+
+- [Mission Making rules](https://github.com/scooby78/160thSOR/wiki/Mission-Making-Rules)
 
 Available functions currently for mission makers are:
 
