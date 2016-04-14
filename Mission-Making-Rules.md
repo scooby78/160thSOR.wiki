@@ -1,6 +1,8 @@
 # 160th SOR Mission Making Rules
 
-## Official Mission Rules – Missions must be fun, no laborious task
+## Official Mission Rules
+
+Remember - Missions must be fun, no laborious task
 
 **Operation Order**
 
