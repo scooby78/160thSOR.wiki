@@ -13,7 +13,7 @@ Available functions currently for mission makers are:
 - [Active intel function](https://github.com/scooby78/160thSOR/wiki/Active-Intel-function)
 - [Unit marker function](https://github.com/scooby78/160thSOR/wiki/Unit-Marker-Function)
 - [Air failure training function](https://github.com/scooby78/160thSOR/wiki/Air-failure-training-function)
-- Zeus tools
+- [Zeus tools](https://github.com/scooby78/160thSOR/wiki/Zues-Tools)
 
 
 
