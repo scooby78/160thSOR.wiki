@@ -2,7 +2,7 @@
 
 ## Official Mission Rules
 
-Remember - Missions must be fun, no laborious task
+Remember - Missions should be fun, not a laborious task
 
 **Operation Order**
 
