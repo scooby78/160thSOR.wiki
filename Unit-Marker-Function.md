@@ -11,6 +11,7 @@ This function allows the mission maker to create a self tracking marker on any u
 Call the function by inserting into the unit's init..
 
 nul = [this,"**enter_marker's_name_here**"] spawn SOR_fnc_markUnits;
+
 (The default time is 5 secs)
 
 ***
