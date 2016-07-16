@@ -2,7 +2,7 @@
 
 ### ---WIP---
 
-Here mission makers can assess information and syntax available in the _**160th_SOR_Loadouts mod**_ and required processes for making mission for official ops.
+Here mission makers can assess information and syntax available in the _**160th_SOR_Loadouts**_ mod and required processes for making mission for official ops.
 
 **Note: The following rules are based on proven experiences and must be followed**
 
