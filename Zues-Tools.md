@@ -13,3 +13,5 @@ This is an embedded function in the Zeus unit selectable in the editor and shoul
 Currently there is only one tool available 
 
 - **Count units on map** - Which will give a breakdown of OpFor, Independent, Civilian units and a total of all three.  It can be used as many times as is required.
+
+- **Clear Zeus Group Bug** - Which will attempt to clear the Zeus group bug.  **Note** - This will not allow more than the Zeus group limit
