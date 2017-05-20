@@ -6,16 +6,20 @@ This script is designed to be used in a trigger for helicopter failure / damage 
 
 ## Syntax: 
 1. Create a trigger area.
-1. Call the function by inserting the following code in the trigger's condition....
-**("Air" countType thislist > 0)**
-1. On Activation add the following code....
-**_nil = [(thisList select 0),true] spawn SOR_fnc_airtraining;**
+1. Call the function by inserting the following code in the trigger's condition.... `("Air" countType thislist > 0)`
 
-You can overrule the random failure selection by choosing one of the three failure types and executing the global    variable....
+1. On Activation add the following code.... `_nil = [(thisList select 0),true] spawn SOR_fnc_airtraining;`
 
-**FAILURE = "";**
+You can overrule the random failure selection by choosing one of the three failure types and executing the global    variable.... 
 
-**FAILURE = "Rotor";** 
+`FAILURE = "<failure type>";`
+
+Example:
+
+`FAILURE = "Rotor";`
 Will fail the tail rotor on 100% of attempts.
 
-Other options are **"Fuel"** and **"Engine"**.
+Options are:
+* `FAILURE = "Rotor";`
+* `FAILURE = "Fuel";`
+* `FAILURE = "Engine";`
