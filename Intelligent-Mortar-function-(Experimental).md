@@ -58,7 +58,13 @@ If placed in a waypoint or a trigger 'on activation' field, will make `spotter1`
 
 **Note: If the spotter is the same class as the uint hunted, the spotter will kill itself.**
 
-The script can be PAUSED via ZEUS or console by using the global execution... `SOR_ARTI_PAUSE = true;`
+The script can be PAUSED via ZEUS or console by using the global execution... 
 
-The script can be DISABLED via ZEUS or console by using the global execution... `SOR_ARTI_STOP = true;`
+`SOR_ARTI_PAUSE = true;`
+
+***
+
+The script can be DISABLED via ZEUS or console by using the global execution... 
+
+`SOR_ARTI_STOP = true;`
 
