@@ -33,7 +33,7 @@ Each object can be interacted with independant of each other but they will all r
 
 ***
 
-nul = ['1',2] spawn SOR_fnc_intelAction;
+`nul = ['1',2] spawn SOR_fnc_intelAction;`
 
 Will use a **R_60mm_HE** explosive to destroy **2** pieces of intel (**Intel1**,**Intel2**) when they are interacted with.  
 
