@@ -25,7 +25,7 @@ Each object requires a name `Intel1` through 3 **AND** requires a map marker (pr
 
 Note: If the marker is not an "empty" type, players will be able to see it.
 
-Each object can be interacted with independant of each other but they will all respond the same.
+Each object can be interacted with independently of each other.
 
 ## Example:
 
