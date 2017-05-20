@@ -21,7 +21,7 @@ It will create a dialog for players to interact with (up to 3 intel objects) and
 
 (This represents the number of intel objects placed.)
   
-Each object requires a name `Intel1` through 3 **AND** requires a map marker (preferably empty) using the naming style `SOR_intel1`through 3.
+Each object requires a name `Intel1` through 3 **AND** requires a map marker (preferably empty) using the naming style `SOR_intel1` through 3.
 
 Note: If the marker is not an "empty" type, players will be able to see it.
 
