@@ -30,8 +30,15 @@ Each object can be interacted with independant of each other but they will all r
 nul = [**'Explosion_type'**,**Number_of_intel_pieces**] spawn SOR_fnc_intelAction;
 
 
+***
+
+
 nul = ['1',2] spawn SOR_fnc_intelAction;
 
-The above example will use a **R_60mm_HE** explosive to destroy **2** pieces of intel (**Intel1**,**Intel2**) when they are interacted with.  
+Will use a **R_60mm_HE** explosive to destroy **2** pieces of intel (**Intel1**,**Intel2**) when they are interacted with.  
 
-The player will receive 8 point grid coordinates for intel (**SOR_intel1** & **SOR_intel1**) respectively.   
+
+***
+
+
+The player will receive 8 point grid coordinates for intel (**SOR_intel1** & **SOR_intel2**) respectively.   
