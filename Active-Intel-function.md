@@ -29,11 +29,9 @@ Each object can be interacted with independant of each other but they will all r
 
 ## Example:
 
-`nul = [**'Explosion_type'**,**Number_of_intel_pieces**] spawn SOR_fnc_intelAction;`
-
+`nul = ['Explosion_type',Number_of_intel_pieces] spawn SOR_fnc_intelAction;`
 
 ***
-
 
 nul = ['1',2] spawn SOR_fnc_intelAction;
 
