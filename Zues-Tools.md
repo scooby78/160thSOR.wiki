@@ -4,7 +4,7 @@ by Scooby
 ## Description:
 This is an embedded function in the Zeus unit selectable in the editor and should be used in official mission frameworks.  It allows the player to select from various tools to help learn / diagnose issues and create better situational awareness during missions and mission making.
 
-##Usage:
+## Usage:
 1. Place down a "ZEUS" unit from the 160th faction.
 1. Use the mouse scroll wheel to select the tools
 1. Select the tool you want to use. 
