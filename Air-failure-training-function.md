@@ -24,7 +24,7 @@ You can overrule the random failure selection by choosing one of the three failu
 
 `FAILURE = "<failure type>";`
 
-Example:
+## Example:
 
 `FAILURE = "Rotor";`
 Will fail the tail rotor on 100% of attempts.
