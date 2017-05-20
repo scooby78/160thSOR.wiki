@@ -17,6 +17,9 @@ This script is designed to be used in a trigger for helicopter failure / damage 
 `_nil = [(thisList select 0),true] spawn SOR_fnc_airtraining;`
 
 
+***
+
+
 You can overrule the random failure selection by choosing one of the three failure types and executing the global    variable.... 
 
 `FAILURE = "<failure type>";`
