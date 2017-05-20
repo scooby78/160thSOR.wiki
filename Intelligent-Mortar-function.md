@@ -20,11 +20,13 @@ The spotter will not be Zeus controllable while in spotting mode although after 
 
 `nul= [this, Name_of_Mortar_unit,'Class_to_hunt'] spawn SOR_fnc_mortar;`
 
+***
 
 **If placed in a trigger init field:**
 
 `nul= [Name_of_Spotter, Name_of_Mortar_unit,'Class_to_hunt'] spawn SOR_fnc_mortar;`
 
+***
 
 Suggested classnames to set for target search criteria:
 
@@ -42,9 +44,17 @@ Suggested classnames to set for target search criteria:
 
 If placed in the Spotter's init field, Blufor units will be hunted and fire missions will be sent to `mortar1` (the gunner).
 
+
+***
+
+
 `nul= [spotter1, mortar1 ,'SoldierWB'] spawn SOR_fnc_mortar; `
 
 If placed in a waypoint or a trigger 'on activation' field, will make `spotter1` hunt Blufor units  and fire missions will be sent to `mortar1` (the gunner).
+***
+
+
+
 
 **Note: If the spotter is the same class as the uint hunted, the spotter will kill itself.**
 
