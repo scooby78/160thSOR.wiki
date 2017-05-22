@@ -19,12 +19,6 @@ If whilst returning to "home" the bomber finds another victim, it will re-engage
 
 ***
 
-**If placed in a trigger init field:**
-
-`nul= [Name_of_Spotter, Name_of_Mortar_unit,'Class_to_hunt'] spawn SOR_fnc_mortar;`
-
-***
-
 Suggested classnames to set for target search criteria:
 
 `'Civilian'` (Civilian)
