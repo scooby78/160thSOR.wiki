@@ -28,15 +28,28 @@ The spotter will not be Zeus controllable while in spotting mode although after 
 
 ***
 
-Suggested classnames to set for target search criteria:
+**Suggested classnames to set for target search criteria:**
 
 `'Civilian'` (Civilian)
 
 `'SoldierWB'` (Blufor)
 
-`'SoldierEB'` (Opfor);
+`'SoldierEB'` (Opfor)
 
 `'SoldierGB'` (Independent)
+
+
+**Ammo Types Used:**
+
+Opfor Mortars:
+
+* MK6 Mortar 		(O_Mortar_01_F) 	uses `'8Rnd_82mm_Mo_shells'`
+
+* 2B14-1 'Podnos'	(rhs_2b14_82mm_vdv) uses `'rhs_mag_3vo18_10'`
+
+Opfor Artillery:
+
+* 2A18M (D-30A)	(rhs_D30_vdv)		uses `'rhs_mag_3of56_10'`
 
 ## Example:
 
