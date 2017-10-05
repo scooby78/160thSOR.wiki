@@ -1,4 +1,4 @@
-# Zues Tools User Action
+# Zeus Tools User Action
 by Scooby
 
 ## Description:
