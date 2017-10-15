@@ -1,0 +1,118 @@
+# 160th SOR Mission Making Guidelines
+
+## Official Mission Guidelines
+
+_From the official Mission Rules – “Missions must be fun, no laborious task”_
+
+### Operation Order
+If you wish to make operations for SOR, you must take on the responsibility of creating the briefing by the end of the preceding mission, as this is when the sign up for the mission is posted. This must include a briefing on enemy composition, disposition, and intent, as well as taskings and information for Havoc. 
+**Requires:**
+* Operation Name
+* Environment (Map)
+* Situation (A.K.A Background)
+* Mission (Our tasking)
+* Enemy threat levels (AA, Armour, Strength, etc)
+* Additional notes (AO map, special occurrences/priorities etc)
+
+
+### Framework
+The official Framework must be used. This is available here: [Latest Framework Release](https://github.com/scooby78/160th-Frameworks/releases/latest).
+Use of the official framework is non-negotiable. It is required for misions to function.
+
+Modifying the framework is allowed, as is porting the framework to another map, with the following conditions, which must be followed as Air and Armour rely on the stability of the framework to do their job.
+* All marker variable names preserved - take care with the respawn marker, and vehicle repair markers
+* Marker locations correct. The respawn marker is required for gear selection, so place it where infantry spawns. Please also make sure Blacksmith and Medevac markers are correct, this is often forgotten.
+* All required assets able to be accessed, I.e helicopters have adequate room to take off, vehicles can be driven out easily. See [Base Starts](#base-starts) for more details on assets.
+* Description.ext included - this is required for the mission to function. You are also required to fill in the mission name, and other informational fields.
+* Additional equipment for the mission is placed in boxes.
+
+
+### Base Starts
+All regiments must start in the same location unless approved by battalion leads.
+If structures are placed to build a base, they must be appropriately set up, as follows:
+* All non-interactive static objects (i.e barriers, walls, buildings with no opening doors):
+    - Simple object
+* Buildings with doors: 
+    - Simulation Disabled
+* Non-enterable vehicles:
+    - locked, and simulation disabled.
+
+### Operational Regiments
+When making a mission for Wednesday Official Operations you should include all regiments. Missions must also be designed so that the different regiments are required to cooperate and work in concert with each other.
+You may exclude regiments with the explicit permission of the regiment leads.
+> Recommend to not exclude Infantry.
+
+
+### Assets/Supplies
+You may delete or add vehicle assets to the framework for a specific mission; however, you must allow the appropriated numbers and types to achieve the mission. Added assets should be from the 160th SOR mod. 
+
+### Scripts and Functions
+**No unauthorised scripts.**
+No exceptions. Any additional script must be cleared with the head of missions. This has led to abandoned missions and rank stripping in the past.
+
+[Authorised 160th SOR functions can be seen here](https://github.com/scooby78/160thSOR/wiki)
+
+### Night Missions
+
+Night missions can be used provided the following;
+* No cloud cover
+* Change the date to June 10th, 2035 as it is a full moon.
+* The gear selector is configured to allow NVG selection. (The block NVG module should be deleted from the framework)
+
+
+### Weather
+Changes in weather can be used provided the following;
+- Mission is within daylight hours. 
+- Limited fog as it can drop server/player FPS
+- Light rain maximum to prevent FPS drop. 
+
+### Enemy Indirect Fire Support
+(Artillery and Mortars)
+Never allow Enemy IDF to fire independently. You can place the units on the mission but Zeus must control their fire to prevent extremely high casualties. 
+
+### Map markers
+* Highlight the Area of Operation
+* Place down a Frontline if required
+* Keep writings short so to keep map clear.
+If these are not followed, it increases the difficulty for players to operate and communicate effectively.
+
+
+### Mission balance
+When designing a mission avoid focusing on one element/unit of 160th SOR, balance the risk and reward for all participants.
+
+### AI Count
+> Needs to be retested since recent performance updates  
+
+No more than 150 AI placed while making the mission however, more can be added by Zeus as AI are killed. 
+
+   
+### Working with Command
+Direct Havoc, Jupiter, and Tombstone to relevant areas of operation, so that they play through the mission mostly as intended, for everyone to enjoy the experience intended.
+Godfather has the authority to give direct orders, but only in exceptional circumstances, i.e to stop the mission going off-track, or end the mission by the 2100 AEST finish.
+Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
+
+
+### Spawning AI
+When adding enemy units with Zeus they must be of the right faction, out of sight of most players, come from the right direction and not be spawned in previously cleared areas.
+
+### Teleporting Players
+Teleporting units is only permitted when a member has disconnected or died due to glitches.
+
+### Missionmaker Ranks
+
+* Green lightning bolt - Mission Support:
+    * Complete Godfather Training + Friday Night Zeus Op
+    * Can play as godfather on a Sunday mission, supervised by a gold mission maker.
+
+* Silver lightning bolt - Mission Maker:
+    * Complete 3 successful Sunday missions
+    * Can play as godfather independently on a Sunday Mission
+    * Can play as godfather on a Wednesday mission, but must be supervised by a gold mission maker.
+
+* Gold lightning bolt - Senior Mission Maker:
+    * Apponted by Head of Missions according to documented criteria
+    * Gold Mission makers are expected to know and follow all mission making rules and guide junior mission makers.
+    * Wednesday missions should always be checked by one other Senior Mission Maker for redundancy's sake.
+
+* Any mission makers disregarding the rules above could have their mission making level reduced.
+* Supervision includes checking the mission file thoroughly to ensure compliance with 160th rules
