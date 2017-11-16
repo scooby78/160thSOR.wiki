@@ -6,7 +6,7 @@ Here mission makers can assess information and syntax available in the _**160th_
 
 **Note: The following rules are based on proven experiences and must be followed**
 
-- [Mission Making rules](https://github.com/scooby78/160thSOR/wiki/Mission-Making-rules)
+- [Mission Making Guidelines](https://github.com/scooby78/160thSOR/wiki/Mission-Making-rules)
 
 
 
