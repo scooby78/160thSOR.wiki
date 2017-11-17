@@ -100,6 +100,16 @@ With the addition of the Building populator and AI patrol spawner functions make
 
 **Note:** With the new addition of performance throttling for 160th spawn scripts, this problem can largely be managed automatically as spawn frequency will react to how the server is performing in real-time.
 
+### Remote Controlling AI
+Mission makers are not to remote control AI.
+Exceptions include:
+* If the AI will perform immersion breaking manoeuvres.
+* If the AI must be stopped from attacking e.g Uncontrolled artillery pieces.
+* If a storyline or immersive action is required.
+* It is to avoid using a script or global code to perform the same animation.
+
+Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
+
 ### Working with Command
 Mission makers / Godfather have the authority to give direct orders only in exceptional circumstances and are not to intervene in the Command flow of a mission unless it is for the following:
 * it is to clarify on Op order tasks or reasonable enemy intel requests.
