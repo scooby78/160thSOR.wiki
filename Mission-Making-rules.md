@@ -108,7 +108,7 @@ Exceptions include:
 * If a storyline or immersive action is required.
 * It is to avoid using a script or global code to perform the same animation.
 
-Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
+Any unnecessary interference in the mission or inappropriate conduct toward players can be considered a breach of mission making rules.
 
 ### Working with Command
 Mission makers / Godfather have the authority to give direct orders only in exceptional circumstances and are not to intervene in the Command flow of a mission unless it is for the following:
