@@ -81,16 +81,27 @@ If these are not followed, it increases the difficulty for players to operate an
 When designing a mission avoid focusing on one element/unit of 160th SOR, balance the risk and reward for all participants.
 
 ### AI Count
-> Needs to be retested since recent performance updates  
+The performance of the server is of absolute importance for mission stability and strict AI counts must be adhered to.
 
-No more than 150 AI placed while making the mission however, more can be added by Zeus as AI are killed. 
+By gauging off the mission sign up an estimate of the AI count can be ascertained from the following:
 
+**The absolute upper limit of AI is 200 at once.**
+
+* 	With 40 - 50 players suspected of joining, limit AI to 150 at once.
+* 	With 51 or more players suspected of joining, limit AI to 100 at once.
+* 	This is a joint Operations lead, mission maker and Zeus responsibility.
+* 	Excessive AI units, if detected after mission start, must be removed by Zeus.
+* 	There is no limit to how many AI units are used over the entire span of a mission. 
+
+> With the addition of the Building populator and AI patrol spawner functions makers can afford to begin a mission with a very low AI count thus allowing for higher performing missions without any extra need to micro manage an entire battlefield.  This is the recommended way to spawn new AI to the battle field.  (This is still WIP)
+
+
+**Note:** With the new addition of performance throttling for 160th spawn scripts, this problem can largely be managed automatically as spawn frequency will react to how the server is performing in real-time.
    
 ### Working with Command
 Direct Havoc, Jupiter, and Tombstone to relevant areas of operation, so that they play through the mission mostly as intended, for everyone to enjoy the experience intended.
 Godfather has the authority to give direct orders, but only in exceptional circumstances, i.e to stop the mission going off-track, or end the mission by the 2100 AEST finish.
 Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
-
 
 ### Spawning AI
 When adding enemy units with Zeus they must be of the right faction, out of sight of most players, come from the right direction and not be spawned in previously cleared areas.
