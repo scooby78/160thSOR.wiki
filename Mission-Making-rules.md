@@ -16,7 +16,7 @@ If you wish to make operations for SOR, you must take on the responsibility of c
 
 
 ### Framework
-The official Framework must be used. This is available here: [Latest Framework Release](https://github.com/scooby78/160th-Frameworks/releases/latest).
+The official Framework must be used. This is available here: [Latest Framework Release](https://github.com/scooby78/160thSOR/releases/latest).
 Use of the official framework is non-negotiable. It is required for misions to function.
 
 Modifying the framework is allowed, as is porting the framework to another map, with the following conditions, which must be followed as Air and Armour rely on the stability of the framework to do their job.
