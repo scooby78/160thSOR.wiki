@@ -83,15 +83,16 @@ When designing a mission avoid focusing on one element/unit of 160th SOR, balanc
 ### AI Count
 The performance of the server is of absolute importance for mission stability and strict AI counts must be adhered to.
 
-By gauging off the mission sign up an estimate of the AI count can be ascertained from the following:
-
 **The absolute upper limit of AI is 200 at once.**
 
+**There is no limit to how many AI units are used over the entire span of a mission.**
+
+By gauging off the mission sign up an estimate of the AI count can be ascertained from the following:
 * 	With 40 - 50 players suspected of joining, limit AI to 150 at once.
 * 	With 51 or more players suspected of joining, limit AI to 100 at once.
 * 	This is a joint Operations lead, mission maker and Zeus responsibility.
 * 	Excessive AI units, if detected after mission start, must be removed by Zeus.
-* 	There is no limit to how many AI units are used over the entire span of a mission. 
+
 
 ### Spawning AI
 When adding enemy units with Zeus they must be of the right faction, out of sight of most players, come from the right direction and not be spawned in previously cleared areas.  
