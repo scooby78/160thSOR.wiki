@@ -14,18 +14,18 @@ If you wish to make operations for SOR, you must take on the responsibility of c
 * Enemy threat levels (AA, Armour, Strength, etc)
 * Additional notes (AO map, special occurrences/priorities etc)
 
-
 ### Framework
 The official Framework must be used. This is available here: [Latest Framework Release](https://github.com/scooby78/160thSOR/releases/latest).
 Use of the official framework is non-negotiable. It is required for misions to function.
 
-Modifying the framework is allowed, as is porting the framework to another map, with the following conditions, which must be followed as Air and Armour rely on the stability of the framework to do their job.
-* All marker variable names preserved - take care with the respawn marker, and vehicle repair markers
+Modifying the framework is allowed, as is porting the framework to another map, with the following conditions, which must be followed as Air and Armour rely on the stability of the framework to do their job. 
+
+**Compositions are available in the framework release file to aid building on new maps.**
+* All marker variable names preserved - take care with the respawn marker, and vehicle repair markers as some have more than one function
 * Marker locations correct. The respawn marker is required for gear selection, so place it where infantry spawns. Please also make sure Blacksmith and Medevac markers are correct, this is often forgotten.
 * All required assets able to be accessed, I.e helicopters have adequate room to take off, vehicles can be driven out easily. See [Base Starts](#base-starts) for more details on assets.
 * Description.ext included - this is required for the mission to function. You are also required to fill in the mission name, and other informational fields.
 * Additional equipment for the mission is placed in boxes.
-
 
 ### Base Starts
 All regiments must start in the same location unless approved by battalion leads.
@@ -41,7 +41,6 @@ If structures are placed to build a base, they must be appropriately set up, as 
 When making a mission for Wednesday Official Operations you should include all regiments. Missions must also be designed so that the different regiments are required to cooperate and work in concert with each other.
 You may exclude regiments with the explicit permission of the regiment leads.
 > Recommend to not exclude Infantry.
-
 
 ### Assets/Supplies
 You may delete or add vehicle assets to the framework for a specific mission; however, you must allow the appropriated numbers and types to achieve the mission. Added assets should be from the 160th SOR mod. 
