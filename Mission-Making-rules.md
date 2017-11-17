@@ -93,11 +93,13 @@ By gauging off the mission sign up an estimate of the AI count can be ascertaine
 * 	Excessive AI units, if detected after mission start, must be removed by Zeus.
 * 	There is no limit to how many AI units are used over the entire span of a mission. 
 
-> With the addition of the Building populator and AI patrol spawner functions makers can afford to begin a mission with a very low AI count thus allowing for higher performing missions without any extra need to micro manage an entire battlefield.  This is the recommended way to spawn new AI to the battle field.  (This is still WIP)
+### Spawning AI
+When adding enemy units with Zeus they must be of the right faction, out of sight of most players, come from the right direction and not be spawned in previously cleared areas.  
 
+With the addition of the Building populator and AI patrol spawner functions makers can afford to begin a mission with a very low AI count thus allowing for higher performing missions without any extra need to micro manage an entire battlefield.  This is the recommended way to spawn new AI to the battle field.  (This is still WIP)
 
 **Note:** With the new addition of performance throttling for 160th spawn scripts, this problem can largely be managed automatically as spawn frequency will react to how the server is performing in real-time.
-   
+
 ### Working with Command
 Mission makers / Godfather have the authority to give direct orders only in exceptional circumstances and are not to intervene in the Command flow of a mission unless it is for the following:
 * it is to clarify on Op order tasks or reasonable enemy intel requests.
@@ -106,9 +108,6 @@ Mission makers / Godfather have the authority to give direct orders only in exce
 * it is due to time constraints (2100 AEST finish).  
 
 Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
-
-### Spawning AI
-When adding enemy units with Zeus they must be of the right faction, out of sight of most players, come from the right direction and not be spawned in previously cleared areas.
 
 ### Teleporting Players
 Teleporting units is only permitted when a member has disconnected or died due to glitches.
