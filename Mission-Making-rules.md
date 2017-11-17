@@ -99,8 +99,12 @@ By gauging off the mission sign up an estimate of the AI count can be ascertaine
 **Note:** With the new addition of performance throttling for 160th spawn scripts, this problem can largely be managed automatically as spawn frequency will react to how the server is performing in real-time.
    
 ### Working with Command
-Direct Havoc, Jupiter, and Tombstone to relevant areas of operation, so that they play through the mission mostly as intended, for everyone to enjoy the experience intended.
-Godfather has the authority to give direct orders, but only in exceptional circumstances, i.e to stop the mission going off-track, or end the mission by the 2100 AEST finish.
+Mission makers / Godfather have the authority to give direct orders only in exceptional circumstances and are not to intervene in the Command flow of a mission unless it is for the following:
+* it is to clarify on Op order tasks or reasonable enemy intel requests.
+* it is to point players to mission required LZ’s.
+* it is absolutely necessary for the mission flow.
+* it is due to time constraints (2100 AEST finish).  
+
 Any unnecessary interference in the mission or inappropriate conduct toward command can be considered a breach of mission making rules.
 
 ### Spawning AI
