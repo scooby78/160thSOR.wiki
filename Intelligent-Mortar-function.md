@@ -16,7 +16,7 @@ The spotter will not be Zeus (waypoint) controllable but will be (remote) contro
 * If the Spotter and the target are not in a clear line of sight, fire missions won't be called in.
 * If the Target is unconscious, fire missions won't be called in.
 
-***This script will auto throttle based on server performance and will self terminate if required to save the server's performance***
+***This script will auto throttle based on server performance and will self terminate if required***
 
 ## Syntax:
 **Simplest method is to place down a compatible artillery unit (2B14-1 'Podnos') and place down a premade Artillery Spotter Unit**
