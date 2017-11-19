@@ -20,7 +20,7 @@ The spotter will not be Zeus (waypoint) controllable but will be (remote) contro
 ***This script will auto throttle based on server performance and will self terminate if required***
 
 ## Syntax:
-**Simplest method is to place down a compatible artillery unit (2B14-1 'Podnos') and place down a premade Artillery Spotter Unit**
+***Simplest method is to place down a artillery group in the 160thSOR group selections***
 
 This will seek out the closest controllable unit (stop nearby additional artillery units from auto firing) and begin sending grids when able.
 ***
