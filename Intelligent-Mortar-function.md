@@ -5,7 +5,8 @@ by Scooby
 
 This is optimised for both SP and MP gameplay.
 
-Will take over an infantry unit (defined as a spotter) when a defined unit side (Blufor, Opfor, etc) moves within range (currently set to 1000m). Once the unit is controlled by the script (spotting mode), it will pull out binoculars and will transfer artillery coordinates to a singular artillery gunner (not the hardware).
+Will take over an infantry unit (defined as a spotter), when a defined unit side (Blufor, Opfor, etc) moves within range (currently set to 1000m). 
+Once the unit is controlled by the script (spotting mode), it will pull out binoculars and will transfer artillery coordinates to the closest defined artillery piece.
 
 **Coordinates sent to the gunner have a fixed AND a random error to stop the AI sniping the target.**
 
@@ -26,13 +27,13 @@ This will seek out the closest controllable unit (stop nearby additional artille
 
 **If placed in the Spotter's init field:**
 
-`nul= [this, Range_of_Spotter, Flee_Distance ,'Class_to_hunt'] spawn SOR_fnc_mortar;`
+`nul= [this, Range_of_Spotter, Flee_Distance ,'Class_to_hunt', 'Arti_Unit_Class'] spawn SOR_fnc_mortar;`
 
 ***
 
 **If placed in a trigger init field:**
 
-`nul= [Name_of_Spotter, Range_of_Spotter, Flee_Distance ,'Class_to_hunt'] spawn SOR_fnc_mortar;`
+`nul= [Name_of_Spotter, Range_of_Spotter, Flee_Distance ,'Class_to_hunt', 'Arti_Unit_Class'] spawn SOR_fnc_mortar;`
 
 ***
 
@@ -61,17 +62,17 @@ Opfor Artillery:
 
 ## Example:
 
-`nul= [this, 1000, 400 ,'SoldierWB'] spawn SOR_fnc_mortar;`
+`nul= [this, 1000, 400 ,'SoldierWB','SOR_FACTION_PMC_Mortar_D'] spawn SOR_fnc_mortar; `
 
-If placed in the Spotter's init field, Blufor units will be hunted and fire missions will be sent to the closest valid mortar unit (the gunner).
+If placed in the Spotter's init field, Blufor units will be hunted and fire missions will be sent to the closest valid mortar unit (SOR_FACTION_PMC_Mortar_D).
 
 
 ***
 
 
-`nul= [spotter1, 1000, 400 ,'SoldierWB'] spawn SOR_fnc_mortar; `
+`nul= [spotter1, 1000, 400 ,'SoldierWB', 'SOR_FACTION_PMC_Mortar_D'] spawn SOR_fnc_mortar;`
 
-If placed in a waypoint or a trigger 'on activation' field, will make **Spotter1** hunt Blufor units  and fire missions will be sent to the closest valid mortar unit (the gunner).
+If placed in a waypoint or a trigger 'on activation' field, will make **Spotter1** hunt Blufor units  and fire missions will be sent to the closest valid mortar unit (SOR_FACTION_PMC_Mortar_D).
 ***
 
 
