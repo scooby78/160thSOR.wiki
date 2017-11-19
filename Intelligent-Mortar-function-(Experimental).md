@@ -9,22 +9,30 @@ Will take over an infantry unit (defined as a spotter) when a defined unit side 
 
 **Coordinates sent to the gunner have a fixed AND a random error to stop the AI sniping the target.**
 
-The spotter will not be Zeus controllable while in spotting mode although after the currently selected target (the unit the spotter is watching) gets within 100m, the script will release control of the unit and allow the AI to return fire and runaway:
+The spotter will not be Zeus (waypoint) controllable but will be (remote) controllable while in spotting mode although after the currently selected target (the unit the spotter is watching) gets within a defined distance (Default is 400m), the script will release control of the unit and allow the AI to return fire runaway and follow waypoint commands:
 
 * If the AI successfully evades the target, it will return to spotting mode automatically.
-* If the Spotter or the Artillery gunner is killed the script will self-terminate.  
+* If the Spotter or the Artillery gunner is killed the script will self-terminate along with the remainder of either Gunner or Spotter.
+* If the Spotter and the target are not in a clear line of sight, fire missions won't be called in.
+* If the Target is unconscious, fire missions won't be called in.
+
+***This script will auto throttle based on server performance and will self terminate if required to save the server's performance***
 
 ## Syntax:
+**Simplest method is to place down a compatible artillery unit (2B14-1 'Podnos') and place down a premade Artillery Spotter Unit**
+
+This will seek out the closest controllable unit (stop nearby additional artillery units from auto firing) and begin sending grids when able.
+***
 
 **If placed in the Spotter's init field:**
 
-`nul= [this, Name_of_Mortar_unit,'Class_to_hunt'] spawn SOR_fnc_mortar;`
+`nul= [this, Range_of_Spotter, Flee_Distance ,'Class_to_hunt'] spawn SOR_fnc_mortar;`
 
 ***
 
 **If placed in a trigger init field:**
 
-`nul= [Name_of_Spotter, Name_of_Mortar_unit,'Class_to_hunt'] spawn SOR_fnc_mortar;`
+`nul= [Name_of_Spotter, Range_of_Spotter, Flee_Distance ,'Class_to_hunt'] spawn SOR_fnc_mortar;`
 
 ***
 
@@ -43,30 +51,28 @@ The spotter will not be Zeus controllable while in spotting mode although after 
 
 Opfor Mortars:
 
-* MK6 Mortar 		(O_Mortar_01_F) 	uses `'8Rnd_82mm_Mo_shells'`
+* MK6 Mortar uses `'8Rnd_82mm_Mo_shells'`
 
-* 2B14-1 'Podnos'	(rhs_2b14_82mm_vdv) uses `'rhs_mag_3vo18_10'`
+* 2B14-1 'Podnos' uses `'rhs_mag_3vo18_10'`
 
 Opfor Artillery:
 
-* 2A18M (D-30A)	(rhs_D30_vdv)		uses `'rhs_mag_3of56_10'`
+* 2A18M (D-30A)	uses `'rhs_mag_3of56_10'`
 
 ## Example:
 
-`nul= [this, mortar1 ,'SoldierWB'] spawn SOR_fnc_mortar; `
+`nul= [this, 1000, 400 ,'SoldierWB'] spawn SOR_fnc_mortar;`
 
-If placed in the Spotter's init field, Blufor units will be hunted and fire missions will be sent to `mortar1` (the gunner).
+If placed in the Spotter's init field, Blufor units will be hunted and fire missions will be sent to the closest valid mortar unit (the gunner).
 
 
 ***
 
 
-`nul= [spotter1, mortar1 ,'SoldierWB'] spawn SOR_fnc_mortar; `
+`nul= [spotter1, 1000, 400 ,'SoldierWB'] spawn SOR_fnc_mortar; `
 
-If placed in a waypoint or a trigger 'on activation' field, will make `spotter1` hunt Blufor units  and fire missions will be sent to `mortar1` (the gunner).
+If placed in a waypoint or a trigger 'on activation' field, will make **Spotter1** hunt Blufor units  and fire missions will be sent to the closest valid mortar unit (the gunner).
 ***
-
-
 
 
 **Note: If the spotter is the same class as the uint hunted, the spotter will kill itself.**
