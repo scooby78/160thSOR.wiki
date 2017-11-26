@@ -13,6 +13,7 @@
 - [[Bluforce Tracker|Unit-Marker-Function]]
 - [[Active intel Function|Active-intel-function]]
 - [[Intelligent Mortar Function|Intelligent-Mortar-function]]
+- [[Weapon Selector|Weapon-Selector]]
 
 ## Training Tools
 - [[Air Training Failures|Air-failure-training-function]]
