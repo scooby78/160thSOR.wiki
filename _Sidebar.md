@@ -3,7 +3,6 @@
 ## Rules and Guidelines
 - [Mission Making Guidelines](Mission-Making-rules)
 - [Official Rules](https://1drv.ms/b/s!AlmopwWndBKqhguVu4F7aPPpJZGX)  
-  For mission-related rules, see §4
 
 ## Zeus Tools
 - [[Zeus Tools|Zeus-Tools]]
