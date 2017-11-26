@@ -6,7 +6,7 @@ Here mission makers can assess information and syntax available in the _**160th_
 
 
 ### [Mission Making Guidelines](Mission-Making-rules)
-### [Official Rules](https://1drv.ms/b/s!AlmopwWndBKqhguVu4F7aPPpJZGX) For mission-related rules, see §4
+### [Official Rules](https://1drv.ms/b/s!AlmopwWndBKqhguVu4F7aPPpJZGX) For mission-related rules, see Section 4
 
 
 
