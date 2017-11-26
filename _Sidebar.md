@@ -1,4 +1,4 @@
-### Always WIPs.
+### Always WIP
 
 ## Rules and Guidelines
 - [Mission Making Guidelines](Mission-Making-rules)
