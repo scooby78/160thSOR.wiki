@@ -39,8 +39,10 @@ If structures are placed to build a base, they must be appropriately set up, as 
 
 ### Operational Regiments
 When making a mission for Wednesday Official Operations you should include all regiments. Missions must also be designed so that the different regiments are required to cooperate and work in concert with each other.
-You may exclude regiments with the explicit permission of the regiment leads.
-> Recommend to not exclude Infantry.
+You may exclude regiments with the explicit permission of the regiment leads as long as;
+* it has been discussed and approved with the Head of Operations; _**and**_
+* it has been discussed and approved by each battalion leader involved; _**and**_
+* it does not occur on a regular basis.
 
 ### Assets/Supplies
 You may delete or add vehicle assets to the framework for a specific mission; however, you must allow the appropriated numbers and types to achieve the mission. Added assets should be from the 160th SOR mod. 
