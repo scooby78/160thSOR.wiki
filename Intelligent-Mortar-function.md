@@ -30,12 +30,6 @@ This will set up a spotter and artillery unit and begin sending grids when able.
 
 ***
 
-**If placed in a trigger init field:**
-
-`nul= [Name_of_Spotter, Range_of_Spotter, Flee_Distance ,'Class_to_hunt', 'Arti_Unit_Class'] spawn SOR_fnc_mortar;`
-
-***
-
 **Suggested classnames to set for target search criteria:**
 
 `'Civilian'` (Civilian)
