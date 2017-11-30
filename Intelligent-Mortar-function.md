@@ -19,7 +19,7 @@ release control of the unit and allow the AI to return fire and runaway.
 ***This script will auto throttle based on server performance and will self terminate if required***
 
 ## Syntax:
-***Simplest method is to place down a 'Mortar (scripted) 160thSOR unit\artillery selections***
+***Simplest method is to place down a 'Mortar (scripted) 160thSOR unit\artillery selections in the 3Den editor***
 
 This will set up a spotter and artillery unit and begin sending grids when able.
 ***
